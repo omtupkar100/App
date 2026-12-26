@@ -1,0 +1,6 @@
+{
+  "name": "SheetMate",
+  "description": "Mobile-first Google Sheets manager designed for Android and desktop. Connect your Google account to create, browse, search, and update spreadsheets safely.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
